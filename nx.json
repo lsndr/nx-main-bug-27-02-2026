@@ -1,0 +1,15 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "neverConnectToCloud": true,
+  "analytics": false,
+  "targetDefaults": {
+    "@nx/js:tsc": {
+      "options": {
+        "outputPath": "{projectRoot}/dist",
+        "rootDir": "{projectRoot}/src",
+        "tsConfig": "{projectRoot}/tsconfig.lib.json",
+        "generatePackageJson": false
+      }
+    }
+  }
+}

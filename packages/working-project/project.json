@@ -1,0 +1,21 @@
+{
+  "name": "working-project",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "options": {
+        "main": "{projectRoot}/main.js"
+      }
+    },
+    "serve": {
+      "executor": "@nx/js:node",
+      "continuous": false,
+      "cache": false,
+      "options": {
+        "buildTarget": "build",
+        "watch": true,
+        "runBuildTargetDependencies": true
+      }
+    }
+  }
+}
